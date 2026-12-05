@@ -341,7 +341,7 @@ p {
   z-index: 50;
   transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease),
     padding 0.4s var(--ease);
-  padding: 22px 0;
+  padding: 16px 0;
 }
 
 .nav--scrolled {
@@ -349,7 +349,7 @@ p {
   backdrop-filter: saturate(140%) blur(14px);
   -webkit-backdrop-filter: saturate(140%) blur(14px);
   box-shadow: 0 1px 0 var(--line);
-  padding: 12px 0;
+  padding: 8px 0;
 }
 
 .nav__inner {
@@ -391,28 +391,25 @@ p {
   color: var(--white);
 }
 
-.wordmark {
-  display: grid;
-  justify-items: center;
-  line-height: 1;
-  color: var(--ink);
+.nav__brand {
+  display: block;
+  justify-self: center;
+  line-height: 0;
 }
 
-.wordmark__name {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 400;
-  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
-  letter-spacing: 0.005em;
+.logo {
+  display: block;
+  height: auto;
 }
 
-.wordmark__sub {
-  margin-top: 6px;
-  font-size: 9.5px;
-  font-weight: 500;
-  letter-spacing: 0.34em;
-  text-transform: uppercase;
-  color: var(--gold);
+.logo--nav {
+  height: 74px;
+  width: auto;
+  transition: height 0.4s var(--ease);
+}
+
+.nav--scrolled .logo--nav {
+  height: 56px;
 }
 
 .nav .btn {
@@ -501,7 +498,7 @@ p {
    ========================================================== */
 .hero {
   position: relative;
-  padding: clamp(130px, 15vw, 190px) 0 clamp(60px, 7vw, 100px);
+  padding: clamp(140px, 15vw, 200px) 0 clamp(60px, 7vw, 100px);
   overflow: hidden;
 }
 
@@ -636,12 +633,9 @@ p {
   fill: var(--ink);
 }
 
-.hero__badge b {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 400;
-  font-size: 30px;
-  color: var(--gold);
+.hero__badge img {
+  width: 58px;
+  height: 58px;
 }
 
 @keyframes spin {
@@ -1592,13 +1586,9 @@ p {
   border-bottom: 1px solid rgba(250, 246, 240, 0.12);
 }
 
-.footer .wordmark {
-  justify-items: start;
-  color: var(--ivory);
-}
-
-.footer .wordmark__sub {
-  color: var(--gold-soft);
+.logo--footer {
+  width: min(320px, 100%);
+  margin-left: -10px;
 }
 
 .footer__blurb {
@@ -1799,8 +1789,9 @@ p {
     height: 104px;
     right: -2%;
   }
-  .hero__badge b {
-    font-size: 24px;
+  .hero__badge img {
+    width: 44px;
+    height: 44px;
   }
   .hero__inset {
     left: -4%;
@@ -1829,10 +1820,11 @@ p {
   .product__customText {
     display: none;
   }
-  .wordmark__sub {
-    font-size: 8.5px;
-    letter-spacing: 0.24em;
-    white-space: nowrap;
+  .logo--nav {
+    height: 56px;
+  }
+  .nav--scrolled .logo--nav {
+    height: 48px;
   }
   .tabs {
     flex-wrap: nowrap;

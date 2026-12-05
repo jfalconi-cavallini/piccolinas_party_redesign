@@ -69,7 +69,7 @@ export default function Hero() {
                   </textPath>
                 </text>
               </svg>
-              <b>P</b>
+              <Image src="/images/brand/butterfly.svg" alt="" width={60} height={60} />
             </div>
           </div>
         </div>

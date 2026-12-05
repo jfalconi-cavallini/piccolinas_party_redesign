@@ -1,4 +1,4 @@
-import { Wordmark } from "./Nav";
+import { Logo } from "./Nav";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="footer__top">
           <div>
-            <Wordmark />
+            <Logo tone="light" full className="logo--footer" />
             <p className="footer__blurb">
               Event design, décor and rentals for weddings, quinceañeras and every celebration
               in between. Merced, California, since 2005.

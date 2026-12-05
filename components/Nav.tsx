@@ -1,14 +1,30 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { nav } from "@/lib/content";
 
-export function Wordmark() {
+export function Logo({
+  tone = "gold",
+  full = false,
+  className = "",
+  priority = false,
+}: {
+  tone?: "gold" | "light";
+  full?: boolean;
+  className?: string;
+  priority?: boolean;
+}) {
+  const file = `logo${tone === "light" ? "-light" : ""}${full ? "" : "-compact"}.svg`;
   return (
-    <span className="wordmark">
-      <span className="wordmark__name">Piccolinas</span>
-      <span className="wordmark__sub">Party · Decoration &amp; Rental</span>
-    </span>
+    <Image
+      src={`/images/brand/${file}`}
+      alt="Piccolinas Party Decoration & Rental"
+      width={749}
+      height={full ? 252 : 190}
+      priority={priority}
+      className={`logo ${className}`}
+    />
   );
 }
 
@@ -46,8 +62,8 @@ export default function Nav() {
           </ul>
           <span className="nav__spacer" aria-hidden="true" />
 
-          <a href="#top" aria-label="Piccolinas Party, back to top" onClick={close}>
-            <Wordmark />
+          <a href="#top" className="nav__brand" aria-label="Piccolinas Party, back to top" onClick={close}>
+            <Logo className="logo--nav" priority />
           </a>
 
           <ul className="nav__links nav__links--right">
